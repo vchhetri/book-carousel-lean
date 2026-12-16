@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "crime-and-punishment",
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "year": 1866,
+    "subgenre": "Dark Psychology",
+    "license_mode": "public_domain",
+    "store_url": "https://www.amazon.in/s?k=Crime+and+Punishment+Dostoevsky",
+    "angle": "Why guilt destroys a person long before anyone finds out.",
+    "status": "queued"
+  },
+  {
+    "slug": "notes-from-underground",
+    "title": "Notes from Underground",
+    "author": "Fyodor Dostoevsky",
+    "year": 1864,
+    "subgenre": "Philosophical Fiction",
+    "license_mode": "public_domain",
+    "store_url": "https://www.amazon.in/s?k=Notes+from+Underground+Dostoevsky",
+    "angle": "How overthinking turns intelligence into self-sabotage.",
+    "status": "queued"
+  },
+  {
+    "slug": "the-metamorphosis",
+    "title": "The Metamorphosis",
+    "author": "Franz Kafka",
+    "year": 1915,
+    "subgenre": "Existential Classic",
+    "license_mode": "public_domain",
+    "store_url": "https://www.amazon.in/s?k=The+Metamorphosis+Franz+Kafka",
+    "angle": "What happens when people only value you for what you provide.",
+    "status": "queued"
+  },
+  {
+    "slug": "white-nights",
+    "title": "White Nights",
+    "author": "Fyodor Dostoevsky",
+    "year": 1848,
+    "subgenre": "Literary Heartbreak",
+    "license_mode": "public_domain",
+    "store_url": "https://www.amazon.in/s?k=White+Nights+Dostoevsky",
+    "angle": "Four nights of hope—and why lonely dreamers confuse attention for love.",
+    "status": "queued"
+  },
+  {
+    "slug": "the-stranger",
+    "title": "The Stranger",
+    "author": "Albert Camus",
+    "year": 1942,
+    "subgenre": "Absurdist Fiction",
+    "license_mode": "commentary_only",
+    "store_url": "https://www.amazon.in/s?k=The+Stranger+Albert+Camus",
+    "angle": "Why society punishes honesty more harshly than apathy.",
+    "status": "queued"
+  },
+  {
+    "slug": "the-silent-patient",
+    "title": "The Silent Patient",
+    "author": "Alex Michaelides",
+    "year": 2019,
+    "subgenre": "Psychological Thriller",
+    "license_mode": "commentary_only",
+    "store_url": "https://www.amazon.in/s?k=The+Silent+Patient+Alex+Michaelides",
+    "angle": "A therapist obsessed with a silent painter—and the twist hiding in plain sight.",
+    "status": "queued"
+  }
+]
